@@ -12,7 +12,7 @@ This is a Laravel 13 project with Vite/Tailwind frontend assets.
 ## 1) Clone Project
 
 ```bash
-git clone <your-repo-url> coding
+git clone https://github.com/Dan-Delvo/coding.git coding
 cd coding
 ```
 
